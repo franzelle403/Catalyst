@@ -1,0 +1,27 @@
+﻿1. How to get the project (PULL / CLONE)
+download the project to your computer
+Write:
+To get the project, I type this:
+git clone LINK
+Example:
+git clone https://github.com/myname/myproject.git
+
+
+2. How to save my work (COMMIT)
+Write:
+When I finish my work, I save it with:
+git add .
+ git commit -m "my message"
+
+
+3. How to send/upload my work to GitHub (PUSH)
+Write:
+To send my saved work to GitHub, I type:
+git push
+
+
+4. How to get new work from GitHub (PULL)
+update my computer with the newest files.
+Write:
+If someone changed something, I update my files with:
+git pull
